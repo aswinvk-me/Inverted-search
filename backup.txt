@@ -1,0 +1,16 @@
+#Index;Word;File_count;File_name;Word_count
+#0;are;1;askd.txt;1
+#0;a;1;file1.txt;1
+#1;books;1;askd.txt;1
+#5;for;1;askd.txt;1
+#6;good;2;file1.txt;1
+#6;good;2;askd.txt;2
+#6;guy.;1;file1.txt;1
+#7;hey;1;askd.txt;1
+#7;hello;1;askd.txt;1
+#8;inverted;1;askd.txt;1
+#8;is;1;file1.txt;1
+#10;knowledge;1;askd.txt;1
+#13;night;1;askd.txt;1
+#18;search;1;askd.txt;1
+#18;swdin;1;file1.txt;1
